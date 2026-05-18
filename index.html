@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestor de tareas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Mis tareas pendientes</h1>
+
+    <section class="add-tasks">
+      <form action="#" id="form-add-task">
+        <input 
+          type="text" 
+          name="tarea" 
+          id="tarea" 
+          placeholder="¿Qué necesitas hacer hoy?" 
+          aria-label="Nombre de la tarea"
+          required
+        />
+        <button type="submit">Agregar tarea</button>
+      </form>
+    </section>
+
+    <section class="tasks">
+      <ul class="tasks__list" id="tasks-list">
+        <!-- <li class="tasks__empty">
+          <p>Parece que aún no hay tareas para mostrar...</p>
+        </li> -->
+        <!-- <li class="tasks__task">
+          <input type="checkbox" />
+          <span>Estudiar etiquetas semánticas</span>
+          <button>X</button>
+        </li>
+        <li class="tasks__task tasks__task--completed"> 
+          <input type="checkbox" checked />
+          <span>Tomar dos litros de agua</span>
+          <button>X</button>
+        </li>
+        <li class="tasks__task">
+          <input type="checkbox" />
+          <span>Avanzar en el proyecto de github</span>
+          <button>X</button>
+        </li> -->
+      </ul>
+    </section>
+
+    <hr />
+
+    <div class="info">
+      <p class="info__pending">Tenes <strong id="tasks-count"></strong> tareas pendientes</p>
+      <button class="info__btn-clear" id="btn-clear">Limpiar completadas</button>
+    </div>
+  </main>
+
+  <script src="index.js"></script>
+</body>
+</html>

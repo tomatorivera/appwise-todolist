@@ -1,0 +1,148 @@
+* {
+  padding: 0;
+  margin: 0;
+  border: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --fondo-azul: #3369fd;
+  --fondo-azul-claro: #5984fa;
+  --fondo-gris: #eeeeee;
+  --fondo-gris-oscuro: #e6e0e0;
+  --fondo-gris-claro: #f7f7f7;
+  --texto-gris: #8d8686;
+  --texto-rojo: #f55050;
+}
+
+body {
+  font-family: sans-serif;
+  background-color: var(--fondo-gris-claro);
+}
+
+/************************
+ * CONTENEDOR PRINCIPAL *
+ ************************/
+
+.container {
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.1);
+  margin: 2rem auto;
+  max-width: 500px;
+  padding: 2rem;
+}
+
+.container h1 {
+  text-align: center;
+}
+
+.container hr {
+  border: 1px solid var(--fondo-gris);
+}
+
+/**************
+ * FORMULARIO *
+ **************/
+
+.add-tasks {
+  margin: .8em 0;
+}
+
+.add-tasks form {
+  display: grid;
+  gap: .5em;
+  grid-template-columns: 70% 30%;
+}
+
+.add-tasks input {
+  border: 1px solid var(--fondo-gris-oscuro);
+  border-radius: 8px;
+  padding: .8em;
+  transition: border .2s ease;
+}
+
+.add-tasks input:hover,
+.add-tasks input:focus {
+  border: 1px solid var(--texto-gris);
+  outline: none;
+}
+
+.add-tasks button {
+  background-color: var(--fondo-azul);
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  transition: background-color .2s ease;
+}
+
+.add-tasks button:hover {
+  background-color: var(--fondo-azul-claro);
+}
+
+/*******************
+ * LISTA DE TAREAS *
+ *******************/
+
+.tasks {
+  margin: 1.5em 0;
+}
+
+.tasks__list {
+  list-style-type: none;
+}
+
+.tasks__task {
+  background-color: var(--fondo-gris-claro);
+  border: 1px solid var(--fondo-gris-oscuro);
+  border-radius: 8px;
+
+  display: flex;
+  gap: .6em;
+  align-items: center;
+
+  margin-bottom: .6em;
+  padding: .8em;
+  position: relative;
+}
+
+.tasks__task button {
+  background-color: transparent;
+  color: var(--texto-rojo);
+  cursor: pointer;
+  position: absolute;
+  padding: 0 .4em;
+  right: 8px;
+}
+
+.tasks__task--completed span {
+  color: var(--texto-gris);
+  text-decoration: line-through;
+}
+
+.tasks__empty {
+  color: var(--texto-gris);
+  text-align: center;
+}
+
+/***************
+ * INFORMACIÓN *
+ ***************/
+
+.info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-top: 1em;
+}
+
+.info__pending {
+  color: var(--texto-gris);
+}
+
+.info__btn-clear {
+  background-color: transparent;
+  color: var(--texto-rojo);
+  cursor: pointer;
+}
